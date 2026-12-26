@@ -1,0 +1,10 @@
+\begin{tabular}{llrrrrr}
+\toprule
+Variant & Model & Precision & Recall & F1 & Bal. acc. & MCC \\
+\midrule
+default threshold & Logistic neuron (SGD) & \textbf{0.583} & 0.438 & 0.500 & 0.636 & 0.295 \\
+F1-optimal threshold (chosen on training folds) & Logistic neuron (SGD) & 0.541 & 0.727 & \textbf{0.620} & \textbf{0.699} & \textbf{0.380} \\
+default threshold & XGBoost & 0.509 & 0.438 & 0.471 & 0.607 & 0.222 \\
+F1-optimal threshold (chosen on training folds) & XGBoost & 0.442 & \textbf{0.859} & 0.584 & 0.641 & 0.287 \\
+\bottomrule
+\end{tabular}

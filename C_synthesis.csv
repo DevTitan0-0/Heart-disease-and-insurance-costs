@@ -1,0 +1,12 @@
+,A - South-African heart disease (CHD),B - Medical insurance charges
+Task,binary,regression
+Metric,ROC-AUC,R2
+Dummy,0.5,-0.007
+Best single-layer,Logistic neuron (SGD) (0.756),Linear regression (OLS) (0.741)
+Best other model,Random forest (0.723),Gradient boosting (0.841)
+Gap (other - neuron),-0.032,0.1
+Largest leak,minority class oversampled before the split (+0.209),claim category (recorded after the year) (+0.266)
+S3: best variant (F1 gain / R2 gain),random undersampling (+0.129),log(1 + y) (+0.019)
+Tuning gain (max),0.121,0.198
+Test: best single-layer,Logistic neuron (SGD) (tuned) (0.839),Linear regression (OLS) (0.745)
+Test: best other model,SVM (RBF) (tuned) (0.825),XGBoost (tuned) (0.867)

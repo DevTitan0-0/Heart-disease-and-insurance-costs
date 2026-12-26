@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+Variant & Perceptron & Logistic neuron (SGD) & Decision tree & SVM (RBF) & Random forest & XGBoost \\
+\midrule
+no balancing & 0.518 & 0.498 & 0.470 & 0.521 & 0.493 & 0.465 \\
+class weights & \textbf{0.567} & 0.607 & 0.497 & 0.575 & 0.488 & 0.503 \\
+random undersampling & 0.503 & \textbf{0.627} & \textbf{0.501} & \textbf{0.575} & \textbf{0.594} & \textbf{0.568} \\
+random oversampling & 0.356 & 0.591 & 0.470 & 0.537 & 0.490 & 0.490 \\
+SMOTE & 0.507 & 0.605 & 0.478 & 0.532 & 0.508 & 0.491 \\
+\bottomrule
+\end{tabular}

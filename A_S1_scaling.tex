@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+Variant & Perceptron & Logistic neuron (SGD) & Decision tree & SVM (RBF) & Random forest & XGBoost \\
+\midrule
+no scaling & 0.667 & 0.711 & 0.602 & 0.725 & 0.724 & 0.681 \\
+z-score (StandardScaler) & 0.687 & 0.756 & 0.600 & 0.716 & 0.723 & 0.681 \\
+min-max [0, 1] & \textbf{0.715} & 0.754 & 0.602 & \textbf{0.742} & 0.725 & 0.681 \\
+robust (median, IQR) & 0.655 & \textbf{0.758} & \textbf{0.608} & 0.725 & 0.724 & 0.681 \\
+z-score + log of skewed columns & 0.688 & 0.752 & 0.602 & 0.722 & \textbf{0.733} & \textbf{0.686} \\
+\bottomrule
+\end{tabular}

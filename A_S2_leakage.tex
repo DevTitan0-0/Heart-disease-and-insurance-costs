@@ -1,0 +1,9 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+Variant & Perceptron & Logistic neuron (SGD) & Decision tree & SVM (RBF) & Random forest & XGBoost \\
+\midrule
+clean protocol & 0.687 & 0.756 & 0.600 & 0.716 & 0.723 & 0.681 \\
+preprocessing fitted on all rows (before the split) & 0.652 & 0.756 & 0.604 & 0.715 & 0.724 & 0.681 \\
+minority class oversampled before the split & 0.667 & 0.753 & 0.747 & 0.758 & 0.910 & 0.890 \\
+\bottomrule
+\end{tabular}

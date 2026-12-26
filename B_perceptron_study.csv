@@ -1,0 +1,9 @@
+,features,eta,epochs run,final train MSE (std. target),validation R2,diverged
+0,standardised,0.001,30,0.24977822688796547,0.7507212068383158,False
+1,standardised,0.01,30,0.2615438018885043,0.7386869467366457,False
+2,standardised,0.1,30,0.44051175009928173,0.5316688743090984,False
+3,standardised,1.0,1,inf,-inf,True
+4,raw,0.001,1,1.7138811542245414e+147,-1.5804199125048932e+147,True
+5,raw,0.01,1,,,True
+6,raw,0.1,1,,,True
+7,raw,1.0,1,,,True

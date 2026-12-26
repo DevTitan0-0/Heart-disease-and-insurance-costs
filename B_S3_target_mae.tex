@@ -1,0 +1,9 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+Variant & ADALINE (SGD) & Linear regression (OLS) & Decision tree & SVM (RBF) & Random forest & XGBoost \\
+\midrule
+raw target & \textbf{4185.094} & 4124.455 & \textbf{3443.068} & \textbf{2571.097} & \textbf{2814.539} & \textbf{3037.092} \\
+log(1 + y) & 4157.722 & \textbf{4209.671} & 3319.711 & 2380.644 & 2275.124 & 2839.787 \\
+target clipped 1-99 \% & 4177.975 & 4117.624 & 3350.946 & 2564.156 & 2774.203 & 3012.308 \\
+\bottomrule
+\end{tabular}

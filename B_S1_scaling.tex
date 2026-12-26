@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+Variant & ADALINE (SGD) & Linear regression (OLS) & Decision tree & SVM (RBF) & Random forest & XGBoost \\
+\midrule
+no scaling & -2434642.631 & \textbf{0.741} & 0.647 & 0.112 & 0.826 & \textbf{0.801} \\
+z-score (StandardScaler) & 0.740 & \textbf{0.741} & \textbf{0.647} & 0.825 & 0.826 & \textbf{0.801} \\
+min-max [0, 1] & 0.729 & \textbf{0.741} & 0.647 & 0.805 & 0.826 & \textbf{0.801} \\
+robust (median, IQR) & \textbf{0.741} & \textbf{0.741} & 0.645 & \textbf{0.830} & \textbf{0.826} & \textbf{0.801} \\
+z-score + log of skewed columns & 0.740 & \textbf{0.741} & \textbf{0.647} & 0.825 & 0.826 & \textbf{0.801} \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,10 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & MAE & RMSE & R$^2$ & MedAE & MAPE (\%) & Fit time (s) \\
+\midrule
+XGBoost (tuned) & \textbf{2716.022} & \textbf{4614.135} & \textbf{0.867} & \textbf{1765.219} & \textbf{33.735} & 0.163 \\
+Linear regression (OLS) & 4517.506 & 6398.910 & 0.745 & 2710.764 & 44.714 & 0.025 \\
+ADALINE (SGD) (tuned) & 4534.964 & 6402.926 & 0.745 & 2719.300 & 45.038 & \textbf{0.019} \\
+Dummy (mean) & 9398.338 & 12701.754 & -0.004 & 7508.492 & 152.088 & 0.020 \\
+\bottomrule
+\end{tabular}
